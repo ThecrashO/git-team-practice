@@ -1,0 +1,88 @@
+/* အရောင်တွေကို ဒီမှာ စုထားတယ် — dark mode လုပ်ရင် ဒီ variable တွေကို ပြောင်းရုံပဲ */
+:root {
+  --color-background: #fffdf8;
+  --color-text: #1f2937;
+  --color-card: #ffffff;
+  --color-border: #e5e0d5;
+  --color-primary: #1d4ed8;
+  --color-on-primary: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Myanmar Text", "Noto Sans Myanmar", "Padauk", sans-serif;
+  background: var(--color-background);
+  color: var(--color-text);
+  line-height: 1.8;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 24px;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.navbar-logo {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Page */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+/* Product card */
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.product-card {
+  padding: 16px;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.product-name {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.product-price {
+  margin: 0 0 16px;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.add-button {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: inherit;
+  cursor: pointer;
+}
+
+.add-button:hover {
+  opacity: 0.9;
+}
