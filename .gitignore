@@ -1,0 +1,16 @@
+# Password နဲ့ key — ဘယ်တော့မှ GitHub ပေါ် မတင်ရ
+.env
+
+# OS က အလိုလို ဆောက်တဲ့ ဖိုင်
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor setting
+.vscode/
+.idea/
+
+# Node.js သုံးလာရင် လိုမယ့် စာရင်း
+node_modules/
+dist/
+*.log
